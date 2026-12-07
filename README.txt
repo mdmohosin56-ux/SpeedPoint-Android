@@ -1,0 +1,1 @@
+Preview only. Fresh SQLite state. Not a port of all V1.0.44 features. No login, returns, credit, backup, sync, multi-item invoices or stable release signing. Build not tested. Do not use for live accounts.
